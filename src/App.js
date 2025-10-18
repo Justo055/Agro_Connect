@@ -11,8 +11,11 @@ import Footer from './components/Footer';
 import image1 from './Images/Image1.jpg'; 
 import image2 from './Images/Image2.jpg';
 import image3 from './Images/Image3.jpg';
-import image4 from './Images/Image4.jpg'; // ADDED: 4th image import
+import image4 from './Images/Image4.jpg'; // ADDED: 4th image 
+
 import image5 from './Images/Image5.jpg'; // ADDED: 5th image import
+
+
 
 // --- Image Array for the Slider ---
 // 2. UPDATED: Array now contains 5 image variables
