@@ -6,6 +6,8 @@ import Footer from './components/Footer';
 // 1. IMPORT YOUR LOCAL IMAGES HERE
 // IMPORTANT: You must ensure these 5 files exist in your ./Images/ directory
 // and that their file names and extensions (e.g., .jpg) are correct.
+
+
 import image1 from './Images/Image1.jpg'; 
 import image2 from './Images/Image2.jpg';
 import image3 from './Images/Image3.jpg';
